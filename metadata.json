@@ -1,0 +1,5 @@
+{
+  "name": "OmniBot AI Assistant",
+  "description": "A multi-model AI assistant that analyzes web pages and provides verified answers from Gemini, Claude, ChatGPT, and DeepSeek.",
+  "requestFramePermissions": []
+}
